@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+
+    <link rel="stylesheet" href="main.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- Signup Section -->
+
+    <div id="signup">
+
+        <h1>Rock Paper Scissors</h1>
+
+        <input type="text" id="nameIP" placeholder="Enter your name">
+
+        <input type="password" placeholder="Enter password">
+
+        <button onclick="begin()">Start Game</button>
+
+    </div>
+
+
+    <!-- Game Section -->
+
+    <div id="game" style="display:none">
+
+        <h2 id="welcome"></h2>
+
+        <button onclick="play('Rock')">🪨 Rock</button>
+
+        <button onclick="play('Paper')">📄 Paper</button>
+
+        <button onclick="play('Scissor')">✂️ Scissor</button>
+
+        <p id="result"></p>
+
+        <button onclick="playAgain()">Next</button>
+
+    </div>
+
+
+    <!-- Feedback Section -->
+
+    <div id="fb" style="display:none">
+
+        <h2>Feedback</h2>
+
+        <input type="text"
+               id="feedbackIP"
+               placeholder="Enter feedback">
+
+        <button onclick="submitFB()">Submit</button>
+
+        <button onclick="restartGame()">Play Again</button>
+
+    </div>
+
+</body>
+
+</html>
